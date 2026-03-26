@@ -1,143 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Mikel Dev | Software Developer</title>
- 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnX | Courses</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<nav class="navbar navbar-dark bg-dark fixed-top">
-  <div class="container-fluid">
-    <a class="navbar-brand text-purple" href="#">Mikel.dev</a>
-    <button id="modeToggle" class="btn btn-outline-light">🌙</button>
-  </div>
-</nav>
- 
-<section class="hero text-center d-flex align-items-center justify-content-center">
-  <div>
-    <h1 class="glow"><b>Hi, I'm Mikel 👾</b></h1>
-    <h2 id="typing"></h2>
-    <p>Building futuristic web experiences.</p>
-  </div>
-</section>
- 
-<section class="container py-5 text-center">
-  <h2 class="mb-4">Core Technical Skills</h2>
-
-  <div class="row">
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Data Structures & Algorithms</h4></div>
+  <aside class="sidebar" id="sidebar">
+    <h2 class="logo">Learn<span>X</span></h2>
+    <a class="active" href="index.html">📚 Courses</a>
+    <a href="dashboard.html">📊 Dashboard</a>
+    <a href="course.html">🎥 Course Player</a>
+    <div class="sidebar-footer">
+      <p>⚡ Learn Daily</p>
     </div>
+  </aside>
+  <main class="main-content">
 
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Problem Solving</h4></div>
-    </div>
+    <header class="topbar">
+      <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+      <h3>Courses</h3>
+      <button class="profile-btn">👤 Profile</button>
+    </header>
 
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Java / Python Programming</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Object-Oriented Programming</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>System Design Basics</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Debugging & Testing</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Frontend Development</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Backend & REST APIs</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>SQL & NoSQL Databases</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Cloud (GCP / AWS)</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>Docker & Kubernetes</h4></div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card skill-card"><h4>AI / Machine Learning Basics</h4></div>
-    </div>
-
-  </div>
-</section>
-<section class="container py-5 text-center">
-  <h2 class="mb-4">Advanced Projects</h2>
-
-  <div class="row">
-
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>Scalable Chat Application</h4>
-        <p>Real-time chat app using WebSockets, optimized for high concurrency.</p>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Upgrade Your Skills With LearnX 🚀</h1>
+        <p>Explore courses, watch videos and track progress like a pro.</p>
+        <button class="btn-primary">Start Learning</button>
       </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>URL Shortener System</h4>
-        <p>Designed scalable backend system like Bit.ly with database optimization.</p>
+      <div class="hero-card">
+        <h3>🔥 Featured Course</h3>
+        <p>Full Stack Web Development</p>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 60%;"></div>
+        </div>
+        <small>Progress: 60%</small>
       </div>
-    </div>
+    </section>
 
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>Distributed File Storage</h4>
-        <p>Cloud-based system for storing and retrieving large-scale data.</p>
+   
+    <section class="search-section">
+      <h2>Available Courses</h2>
+      <input type="text" id="searchInput" placeholder="Search courses... 🔍">
+    </section>
+
+    <section class="course-container" id="courseList">
+      <div class="course-card">
+        <h3>HTML & CSS Mastery</h3>
+        <p>Build modern responsive websites from scratch.</p>
+        <span class="tag">Beginner</span>
+        <button class="btn-secondary" onclick="openCourse('HTML & CSS Mastery')">View Course</button>
       </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>AI Chatbot Assistant</h4>
-        <p>Built intelligent chatbot using NLP and machine learning models.</p>
+      <div class="course-card">
+        <h3>JavaScript Essentials</h3>
+        <p>Learn DOM, events, functions, and dynamic UI.</p>
+        <span class="tag">Intermediate</span>
+        <button class="btn-secondary" onclick="openCourse('JavaScript Essentials')">View Course</button>
       </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>Recommendation System</h4>
-        <p>AI-based system suggesting products using user behavior data.</p>
+      <div class="course-card">
+        <h3>React Development</h3>
+        <p>Build fast web apps using React components.</p>
+        <span class="tag">Advanced</span>
+        <button class="btn-secondary" onclick="openCourse('React Development')">View Course</button>
       </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card project-card">
-        <h4>Microservices E-commerce App</h4>
-        <p>Full-stack scalable app using APIs, authentication & cloud deployment.</p>
+      <div class="course-card">
+        <h3>Python for AI</h3>
+        <p>Learn Python basics for AI and automation.</p>
+        <span class="tag">Intermediate</span>
+        <button class="btn-secondary" onclick="openCourse('Python for AI')">View Course</button>
       </div>
-    </div>
+      <div class="course-card">
+        <h3>SQL Database Fundamentals</h3>
+        <p>Learn SQL queries and database concepts.</p>
+        <span class="tag">Beginner</span>
+        <button class="btn-secondary" onclick="openCourse('SQL Database Fundamentals')">View Course</button>
+      </div>
+      <div class="course-card">
+        <h3>DSA Basics</h3>
+        <p>Start problem-solving with data structures & algorithms.</p>
+        <span class="tag">Advanced</span>
+        <button class="btn-secondary" onclick="openCourse('DSA Basics')">View Course</button>
+      </div>
+    </section>
 
-  </div>
-</section>
- 
-<section class="container py-5 text-center">
-  <h2>Contact</h2>
-  <input class="form-control my-2" placeholder="Name">
-  <input class="form-control my-2" placeholder="Email">
-  <textarea class="form-control my-2" placeholder="Message"></textarea>
-  <button class="btn btn-purple">Send</button>
-</section>
+    <footer class="footer">
+      <p>© 2026 LearnX | Internship Task-4 💜</p>
+    </footer>
 
-<script src="script.js"></script>
+  </main>
+
+  <script src="script.js"></script>
 </body>
-</html>  
+</html>
