@@ -1,105 +1,62 @@
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #0b0f1a;
-  color: white;
+    background: #0a0a0f;
+    color: white;
+    font-family: 'Courier New';
+}
+ 
+.text-purple {
+    color: #a855f7 !important;
 }
 
-.chat-container {
-  max-width: 900px;
-  margin: auto;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.header {
-  background: #111827;
-  padding: 15px;
-  text-align: center;
-  font-size: 22px;
-  font-weight: bold;
-  color: #8b5cf6;
-  border-bottom: 2px solid #8b5cf6;
-}
-
-.messages {
-  flex: 1;
-  padding: 15px;
-  overflow-y: auto;
-  background: #0b0f1a;
-}
-
-.message {
-  background: #111827;
-  padding: 10px 15px;
-  margin: 10px 0;
-  border-radius: 12px;
-  animation: fadeIn 0.4s ease;
-  border-left: 4px solid #8b5cf6;
-}
-
-.message strong {
-  color: #8b5cf6;
-}
-
-.time {
-  font-size: 12px;
-  color: #cbd5e1;
-  margin-top: 5px;
-}
-
-.input-box {
-  display: flex;
-  padding: 10px;
-  background: #111827;
-  border-top: 2px solid #8b5cf6;
-}
-
-.input-box input {
-  flex: 1;
-  padding: 12px;
-  border: none;
-  border-radius: 8px;
-  outline: none;
-  font-size: 16px;
-}
-
-.input-box button {
-  margin-left: 10px;
-  padding: 12px 18px;
-  background: #8b5cf6;
-  border: none;
-  color: white;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.input-box button:hover {
-  background: #7c3aed;
-  transform: scale(1.05);
+.btn-purple {
+    background: #a855f7;
+    color: white;
 }
 
  
-@keyframes fadeIn {
-  from {
+.hero {
+    height: 100vh;
+}
+ 
+.glow {
+    color: #a855f7;
+    text-shadow: 0 0 10px #a855f7, 0 0 20px #9333ea;
+}
+ 
+.skill-card, .project-card {
+    background: #1a1a2e;   
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 1px solid #a855f7;
+    color: #ffffff;        
+    transition: 0.3s;
+}
+ 
+.skill-card h4,
+.project-card h4 {
+    color: #e9d5ff;  
+}
+ 
+.project-card p {
+    color: #cbd5e1;   
+}
+
+ 
+.skill-card:hover, .project-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #a855f7;
+    background: #2a2a40;
+}
+
+ 
+.hidden {
     opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
+    transform: translateY(50px);
+}
+
+.show {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
- 
-@media (max-width: 600px) {
-  .header {
-    font-size: 18px;
-  }
-
-  .input-box input {
-    font-size: 14px;
-  }
+    transition: 0.6s;
 }

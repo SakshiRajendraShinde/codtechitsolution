@@ -1,22 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CodTech Chat App</title>
-
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Mikel Dev | Software Developer</title>
  
-  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
- 
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+<nav class="navbar navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-purple" href="#">Mikel.dev</a>
+    <button id="modeToggle" class="btn btn-outline-light">🌙</button>
+  </div>
+</nav>
+ 
+<section class="hero text-center d-flex align-items-center justify-content-center">
+  <div>
+    <h1 class="glow"><b>Hi, I'm Mikel 👾</b></h1>
+    <h2 id="typing"></h2>
+    <p>Building futuristic web experiences.</p>
+  </div>
+</section>
+ 
+<section class="container py-5 text-center">
+  <h2 class="mb-4">Core Technical Skills</h2>
 
-  <div id="root"></div>
+  <div class="row">
 
-  <script type="text/babel" src="app.js"></script>
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Data Structures & Algorithms</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Problem Solving</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Java / Python Programming</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Object-Oriented Programming</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>System Design Basics</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Debugging & Testing</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Frontend Development</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Backend & REST APIs</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>SQL & NoSQL Databases</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Cloud (GCP / AWS)</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>Docker & Kubernetes</h4></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card skill-card"><h4>AI / Machine Learning Basics</h4></div>
+    </div>
+
+  </div>
+</section>
+<section class="container py-5 text-center">
+  <h2 class="mb-4">Advanced Projects</h2>
+
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>Scalable Chat Application</h4>
+        <p>Real-time chat app using WebSockets, optimized for high concurrency.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>URL Shortener System</h4>
+        <p>Designed scalable backend system like Bit.ly with database optimization.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>Distributed File Storage</h4>
+        <p>Cloud-based system for storing and retrieving large-scale data.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>AI Chatbot Assistant</h4>
+        <p>Built intelligent chatbot using NLP and machine learning models.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>Recommendation System</h4>
+        <p>AI-based system suggesting products using user behavior data.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card project-card">
+        <h4>Microservices E-commerce App</h4>
+        <p>Full-stack scalable app using APIs, authentication & cloud deployment.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+ 
+<section class="container py-5 text-center">
+  <h2>Contact</h2>
+  <input class="form-control my-2" placeholder="Name">
+  <input class="form-control my-2" placeholder="Email">
+  <textarea class="form-control my-2" placeholder="Message"></textarea>
+  <button class="btn btn-purple">Send</button>
+</section>
+
+<script src="script.js"></script>
 </body>
-</html>
+</html>  
